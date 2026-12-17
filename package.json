@@ -15,7 +15,7 @@
     "check": "biome check"
   },
   "dependencies": {
-    "@lobehub/icons": "^5.0.1",
+    "@lobehub/icons": "^6.0.0",
     "@plausible-analytics/tracker": "^0.4.4",
     "@tailwindcss/vite": "^4.1.18",
     "@tanstack/react-devtools": "^0.10.13",
